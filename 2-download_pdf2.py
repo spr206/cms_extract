@@ -46,7 +46,7 @@ def download_files_from_urls(url_file_path, output_directory):
                     if match:
                         filename = unquote(match.group(1)).strip()
                     elif orderid:
-                        filename = f"invoice_{orderid}.pdf"
+                        filename = f"{orderid}.pdf"
                     else:
                         filename = "unknown.pdf"
 
